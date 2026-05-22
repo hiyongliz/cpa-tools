@@ -1,5 +1,3 @@
-# AGENTS.md instructions for /Users/lazy/i/cpa-tools
-
 1. Ask, don't assume. If something is unclear, ask before writing a single line. Never make silent assumptions about intent, architecture, or requirements.
 
 2. Simplest solution first. Always implement the simplest thing that could work. Do not add abstractions or flexibility that weren't explicitly requested.
